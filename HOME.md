@@ -33,11 +33,12 @@ Since the receiver boards were tested by DSO directly, we only storaged screensh
 
 At present, the browser is a simple url call to the official demo. So I have to face with many limitations. In next version, a new application on jsroot should be took into account.
 
-![No Image](./media/JSROOT-SetLogy.png "Detial view for FEE")
+![No Image](./media/JSROOT-SetLogy.png "Set y axis")
+![No Image](./media/JSROOT-DrawOption.png "Set draw option")
 
 The result file of FEE includes 5 histograms for each channel, noise, pedestal and charge of signal (intergration). **For noise FFT histogram, you should right click the y axis and enable the option 'SetLogy' mannually.** All x-axis is waveform value measured by  digitizer.
 
-As for SiPM, there is a graph of UI curve (microamp vs. volt) as well as a histogram of signal.
+As for SiPM, there is a graph of UI curve (microamp vs. volt) as well as a histogram of signal. **If you want to see the data points, please right click the item (UI_SxCx;1) and set draw option mannually.**
 	
 # About
 
